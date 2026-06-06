@@ -1,0 +1,47 @@
+exclusive-dream-giveaway/
+│
+├── frontend/
+│   ├── app/
+│   ├── components/
+│   ├── pages/
+│   ├── public/
+│   ├── styles/
+│   └── hooks/
+│
+├── backend/
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── routes/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── services/
+│   │   └── utils/
+│   │
+│   └── tests/
+│
+├── database/
+│   ├── schema/
+│   └── migrations/
+│
+├── docs/
+│   ├── API.md
+│   ├── CONTRIBUTING.md
+│   ├── DEPLOYMENT.md
+│   └── ARCHITECTURE.md
+│
+├── assets/
+│   ├── logos/
+│   ├── images/
+│   └── banners/
+│
+├── .github/
+│   ├── workflows/
+│   ├── ISSUE_TEMPLATE/
+│   └── PULL_REQUEST_TEMPLATE.md
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+├── package.json
+├── docker-compose.yml
+└── .env.example
